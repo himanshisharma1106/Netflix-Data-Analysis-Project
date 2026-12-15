@@ -1,0 +1,31 @@
+
+NETFLIX BUSINESS INSIGHTS REPORT
+
+1. Content Distribution:
+Movies account for 69.69% of Netflix content,
+while TV Shows account for 30.31%.
+
+2. Release Year Analysis:
+2018 was the highest content release year
+with 1,144 titles.
+
+3. Country Analysis:
+United States leads with 3,240 titles,
+followed by India with 1,056 titles.
+
+4. Genre Analysis:
+International Movies is the most common genre
+with 2,751 titles.
+
+5. Content Rating:
+TV-MA is the most common rating
+with 3,204 titles.
+
+6. Content Addition:
+2019 recorded the highest content additions
+with 2,013 titles.
+
+7. Business Recommendation:
+Netflix can focus on regional content,
+international genres, and diverse TV Shows
+to improve its content strategy.
