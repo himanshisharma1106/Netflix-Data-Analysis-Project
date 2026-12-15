@@ -1,6 +1,5 @@
 # **Netflix Data Analysis Using Python**
 
-### **Internship Project – Auspify Technologies**
 
 ---
 
@@ -92,9 +91,4 @@ This project provided practical experience in Python-based data cleaning, explor
 
 ---
 
-### **Internship**
-* **Organization:** Auspify Technologies
-* **Domain:** Data Analysis Using Python
-* **Status:** Completed
 
----
